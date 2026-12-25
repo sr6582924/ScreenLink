@@ -1,0 +1,8 @@
+cryptography>=43,<52
+PySide6-Essentials>=6.8,<7
+rapidocr>=3.10,<4
+onnxruntime>=1.19,<2
+ctranslate2>=4.6,<5
+sentencepiece>=0.2,<0.3
+pyobjc-framework-Cocoa>=10; sys_platform == 'darwin'
+pyobjc-framework-Quartz>=10; sys_platform == 'darwin'

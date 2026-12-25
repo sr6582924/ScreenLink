@@ -1,0 +1,1 @@
+"""ScreenLink desktop application."""
