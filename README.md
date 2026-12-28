@@ -2,9 +2,16 @@
 
 用一套键鼠在同一局域网内操作一台 Mac 和一台 Windows 电脑。两边都能发起控制，文字和文件也能双向复制粘贴。
 
+## 下载
+
+- **Windows x64**。下载 [ScreenLink.exe](https://github.com/sr6582924/ScreenLink/releases/latest/download/ScreenLink.exe)，双击即可运行，无需安装 Python 或编译。
+- **macOS**。在 Mac 上运行 `python3 build_mac.py` 生成 `ScreenLink.app`，详见下方的打包说明。
+
+[发行记录和校验文件](https://github.com/sr6582924/ScreenLink/releases/latest) · [第三方组件与许可证](THIRD_PARTY_NOTICES.md)
+
 ## 快速开始
 
-1. 在 Windows 和 Mac 上分别获取本仓库，在对应系统上运行下方的打包命令。
+1. 在 Windows 上下载客户端，在 Mac 上按下方说明打包。
 2. 双击客户端，点桌面浮标打开设置。在局域网设备列表中选中另一台电脑。
 3. 两端核对校验值并确认，再设置对方屏幕的方向。把鼠标推到本机主屏幕对应的边缘即可切换。
 
