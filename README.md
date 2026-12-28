@@ -5,13 +5,13 @@
 ## 下载
 
 - **Windows x64**。下载 [ScreenLink.exe](https://github.com/sr6582924/ScreenLink/releases/latest/download/ScreenLink.exe)，双击即可运行，无需安装 Python 或编译。
-- **macOS**。在 Mac 上运行 `python3 build_mac.py` 生成 `ScreenLink.app`，详见下方的打包说明。
+- **macOS（Apple 芯片）**。下载 [ScreenLink-macOS.zip](https://github.com/sr6582924/ScreenLink/releases/latest/download/ScreenLink-macOS.zip)，解压后将 `ScreenLink.app` 拖到「应用程序」并打开。Intel Mac 可查看下方的源码打包说明。
 
 [发行记录和校验文件](https://github.com/sr6582924/ScreenLink/releases/latest) · [第三方组件与许可证](THIRD_PARTY_NOTICES.md)
 
 ## 快速开始
 
-1. 在 Windows 上下载客户端，在 Mac 上按下方说明打包。
+1. 在两台电脑上分别下载并运行对应的客户端。
 2. 双击客户端，点桌面浮标打开设置。在局域网设备列表中选中另一台电脑。
 3. 两端核对校验值并确认，再设置对方屏幕的方向。把鼠标推到本机主屏幕对应的边缘即可切换。
 
